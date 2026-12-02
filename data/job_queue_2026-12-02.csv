@@ -1,0 +1,79 @@
+﻿applied,applied_on,match_feedback,score,title,company,location,url,frozen_score,legacy_score,percentile,band,jd_difficulty,must_coverage,missing_must,top_gaps,score_flags,sub_scores,company_tier,company_basis,company_evidence,source,apply_channel,salary_min,salary_max,updated_at,resume_docx,resume_pdf,tailored_summary,bullets_to_lead_with,rewritten_bullets,keywords_to_add_if_true,fit_exact,fit_partial,fit_gaps,outreach_note,change_log,honest_gap_note,missing_keywords,exp_verdict,exp_confidence,exp_required,exp_why,description_snippet
+no,,,28,Assistant Vice President - Relationship Manager - Bank Partnerships & Credit Cards - FinTech,Employee Forums,"Mumbai, Maharashtra",https://www.iimjobs.com/j/assistant-vice-president-relationship-manager-bank-partnerships-credit-cards-fintech-1734408?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,48,50,12,weak,0.44,1/6,"Understanding of credit card products, underwriting, digital onboarding, Project management excellence, Analytical and problem-solving ability, High ownership, execution mindset and cross-functional coordination, Excellent communication and presentation skills","[{""need"": ""Understanding of credit card products, underwriting, digital onboarding"", ""gain"": 5}, {""need"": ""Project management excellence"", ""gain"": 5}, {""need"": ""Analytical and problem-solving ability"", ""gain"": 5}, {""need"": ""High ownership, execution mindset and cross-functional coordination"", ""gain"": 5}, {""need"": ""Excellent communication and presentation skills"", ""gain"": 5}]",,"{""skill_match"": 0.0947, ""experience_fit"": 0.85, ""domain"": 0.5, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,serpapi,aggregator,,,,data/resumes/2026-12-02/Employee_Forums_Assistant_Vice_President_Relationship_Ma/Mehul_Agarwal.docx,data/resumes/2026-12-02/Employee_Forums_Assistant_Vice_President_Relationship_Ma/Mehul_Agarwal.pdf,"Product Manager with 4+ years of experience across digital lending, growth, and multi-partner network management at Bajaj Finance. Proven track record of owning end-to-end partner ecosystems, cross-functional delivery across 10 functions, and driving digital onboarding and conversion optimisation. Brings extensive experience managing complex stakeholder relationships, program delivery, and performance analytics for lending portfolios.","[""Grew the live partner network from 4 to 6 lenders (2 more in build), negotiating lead-exchange and commission economics with Legal, Business, and Technology so a single customer can be matched against multiple partners’ criteria and monetised through distribution."", ""Part of a ~20-member cross-functional pod (product, engineering, growth, CX, analytics) with 2 direct reports, aligning 10 functions — Business, Sales, Call Centre, Credit Policy, Risk, Legal, Compliance, IT, CX, and Marketing."", ""Designed and shipped the MCP (Minimum Credit Parameters) Master and Lead Allocation Master — a two-sided matching engine that scores ~90,000 leads/month against each partner’s credit criteria and routes every lead to its best-fit lender, lifting lead-to-login conversion 40% and lead-to-disbursal from 0.5% to 0.7% at a ~40% approval rate and 50% match rate.""]","[{""original"": ""Grew the live partner network from 4 to 6 lenders (2 more in build), negotiating lead-exchange and commission economics with Legal, Business, and Technology so a single customer can be matched against multiple partners’ criteria and monetised through distribution."", ""rewritten"": ""Managed and expanded the live partner network from 4 to 6 lenders (2 more in build) by coordinating lead-exchange and commission economics across Legal, Business, and Technology stakeholders for multi-partner distribution.""}, {""original"": ""Part of a ~20-member cross-functional pod (product, engineering, growth, CX, analytics) with 2 direct reports, aligning 10 functions — Business, Sales, Call Centre, Credit Policy, Risk, Legal, Compliance, IT, CX, and Marketing."", ""rewritten"": ""Executed cross-functional program delivery as part of a ~20-member pod, aligning 10 functions including Business, Sales, Call Centre, Credit Policy, Risk, Legal, Compliance, IT, CX, and Marketing.""}, {""original"": ""Designed and shipped the MCP (Minimum Credit Parameters) Master and Lead Allocation Master — a two-sided matching engine that scores ~90,000 leads/month against each partner’s credit criteria and routes every lead to its best-fit lender, lifting lead-to-login conversion 40% and lead-to-disbursal from 0.5% to 0.7% at a ~40% approval rate and 50% match rate."", ""rewritten"": ""Led end-to-end project execution for onboarding and matching engines, scoring ~90,000 leads/month against partner credit criteria to route leads and lift lead-to-login conversion 40% and lead-to-disbursal from 0.5% to 0.7%.""}, {""original"": ""Rebuilt the application journey with UI/UX — cutting drop-off 40% and completion time 15%, lifting completed applications 30% and automating 22% more of the journey end-to-end through straight-through processing."", ""rewritten"": ""Improved digital onboarding journeys through UI/UX optimisation, cutting drop-off 40% and completion time 15% while driving straight-through processing automation.""}]","[""Stakeholder Management"", ""Digital Onboarding"", ""Cross-Functional Coordination"", ""Project Execution"", ""Analytics"", ""Process Simplification""]","[""Stakeholder management and cross-functional coordination across Business, Risk, Legal, IT, and Operations"", ""Project execution and end-to-end delivery of digital journeys"", ""Analytics and performance monitoring using SQL, Google Analytics, and dashboards"", ""High ownership, execution mindset, and business target delivery""]","[""Partner network management: CV shows managing a network of 6 lending partners and routing leads, but does not explicitly mention credit card issuer partnerships."", ""Issuance targets: CV carries monthly disbursal targets (~₹100 Cr/month) rather than specific credit card issuance metrics.""]","[""Direct experience managing credit card products, underwriting ecosystems, and co-brand card programs""]","Hi, I lead digital growth and partner integrations at Bajaj Finance, managing multi-partner networks and routing engines at scale. My experience in cross-functional project execution and digital onboarding aligns well with the AVP Relationship Manager role. Would love to connect.","Summary rewritten for this JD; 1 bullet(s) reworded to JD vocabulary (metrics preserved verbatim); Bullets reprioritized in: Product Manager - Home Loans; Skill groups reordered (Business, Growth & Partnerships first); Skill items resequenced toward JD mentions","The CV demonstrates extensive multi-partner lending and digital journey experience at Bajaj Finance, but lacks direct domain experience specifically in credit card issuance and co-brand card programs.","issuance, card, bank, relationship, project, execution, onboarding, programs, activation, banks, understanding, targets",over_senior,inferred,7-13,"title implies roughly 7-13 years (centre ~10y), above your 8-year ceiling — inferred from wording, not stated in the posting","Relationship Manager (RM) / AVP : will own and grow the credit card business for partner banks. The role requires strong stakeholder management, project execution capability and a deep understanding of digital onboarding, risk processes and card issuance ecosystems. RM will be responsible for achieving issuance targets, enabling new journeys and ensuring smooth cross-functional delivery.
+
+Key Responsibilities
+
+1. Relationship Management
+
+- Act as the single point of contact for partner banks across Product, IT, Operations, Risk, Compliance and Marketing teams.
+
+- Establish strong working relationships from GM to Manager levels to drive joint business goals.
+
+- Conduct monthly business reviews and ensure alignment on key initiatives.
+
+2. Issuance Growth & Business Delivery
+
+- Drive monthly credit card issuance targets across digital, branch, and pre-approved channels.
+
+- Identify growth levers such as simplified journeys, co-brand programs, VAS partnerships, activation campaigns.
+
+3. Project & Program Management
+
+- Lead end-to-end delivery of Projects.
+
+- Coordinate with ISG Product, Technology, BI, Risk and Ops teams for timely execution.
+
+- Maintain a structured PMO-style tracker for all partner deliverables.
+
+4. Operations & Issue Resolution
+
+- Work with bank and ISG operations teams to resolve onboarding, system and other open issues.
+
+- Drive process simplification and reduce TATs to improve customer experience.
+
+5. Analytics & Performance Monitoring
+
+- Review issuance, activation, spend and portfolio dashboards to identify gaps and opportunities.
+
+- Provide insights on branch-level performance, customer segmentation, and competitor benchmarking.
+
+6. Marketing & Portfolio Initiatives
+
+- Collaborate with bank marketing to run targeted campaigns for ETB, NTB segment and activation programs.
+
+- Support customer communication strategies.
+
+7. Compliance, Governance & Reporting
+
+- Ensure all programs are compliant with partner bank policies and regulatory guidelines.
+"
+no,,,27,Banking Alliance & Partnership - Manager/Sr. Manager - General Trade QR_SB_EDC - Noida,Paytm Payments,"Noida, Uttar Pradesh",https://myinternships.in/jobs/paytm-payments-is-hiring-banking-alliance-and-partnership-manager-sr-manager-general-trade-87e729?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,38,43,7,weak,0.31,1/4,"bankingalliances, financial partnerships, b2b fintech sales","[{""need"": ""bankingalliances"", ""gain"": 3}, {""need"": ""financial partnerships"", ""gain"": 3}, {""need"": ""b2b fintech sales"", ""gain"": 3}, {""need"": ""banking alliance partnership"", ""gain"": 1}, {""need"": ""manager/sr"", ""gain"": 1}]",,"{""skill_match"": 0.13, ""experience_fit"": 0.828, ""domain"": 0.25, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,serpapi,aggregator,,,,,,,[],[],[],[],[],[],,,,"paytm, payments, banking, payment, financial, solutions, gateway, services, businesses, employer, noida, support",good_fit,stated,5-6,"asks for 5-6 years, you have 4","Paytm Payments is hiring for Banking Alliance & Partnership - Manager/Sr. Manager - General Trade QR_SB_EDC - Noida in Noida. This opening was published by Paytm Payments on their official lever careers board on 9 June 2026 and was verified as still open on 23 September 2026.
+
+About Paytm Payments
+
+• Accept UPI, cards, netbanking & more with India’s trusted payment gateway. Fast settlement, easy integration, and 24/7 support for your business.
+
+TITAN Group uses Paytm as a preferred payment gateway, their powerful Dashboard power payments at scale, also a very dynamic & real-time analytics dashboard panel, a first-of-its-kind feature that allows automated reconciliation & function of refunds instantly.
+
+Paytm Payment Gateway has been a trusted partner for PhysicsWallah, ensuring high success rates and seamless fee payments for our students. Its reliable and user-friendly solutions make payments convenient and hassle-free.
+
+• Marketing Alliances , BlinkIt We are delighted to have Paytm as our leading payment partner!
+
+Paytm's powerful dashboard provides end-to-end automated reconciliation and settlement reports. We also work together closely to provide innovative campaigns for our users.
+
+• Start The Next Chapter In Your Growth. You can use your existing Paytm Payments account for sign-in or create a new account
+
+• {' '} {' '} Payment gateway solutions that help you accept payments and manage your business online.
+
+• Website URL: www.paytmpayments.com Full legal name: Paytm Payments Services Limited
+
+• Telephone number: +91 120 4890600 Email ID: secretarial@paytmpayments.com
+
+• The online payment aggregator (PA) is provided by Paytm Payments Services Ltd. (PPSL)
+
+• Paytm Payments Services Limited (PPSL) – powering millions of businesses with secure, reliable payment gateway solutions across India.
+
+to the Mainstream Economy. We are driving financial inclusion by empowering India's top online brands, startups and small merchants to accept digital payments and manage th"
+no,,,23,IT Project Technical Lead Business Analyst,Citi,Pune Maharashtra India,https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/IT-Project-Technical-Lead-Business-Analyst_261009120-1,31,64,2,weak,0.08,0/0,,"[{""need"": ""project technical"", ""gain"": 12}, {""need"": ""technical lead"", ""gain"": 12}, {""need"": ""business analyst"", ""gain"": 12}]",,"{""skill_match"": 0.25, ""experience_fit"": 0.85, ""domain"": 0, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,workday,direct,,,Posted Today,,,,[],[],[],[],[],[],,,,,over_senior,inferred,8-14,"title implies roughly 8-14 years (centre ~11y), above your 8-year ceiling — inferred from wording, not stated in the posting",261009120
+no,,,13,Equity Quantitative Analyst - Project Manager / Business Analyst,Citi,Mumbai Maharashtra India,https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Equity-Quantitative-Analyst---Project-Manager---Business-Analyst_261010315-1,29,53,1,weak,0.08,0/0,,"[{""need"": ""equity quantitative analyst"", ""gain"": 16}, {""need"": ""project manager"", ""gain"": 16}, {""need"": ""business analyst"", ""gain"": 16}]",,"{""skill_match"": 0, ""experience_fit"": 0.85, ""domain"": 0, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,workday,direct,,,Posted 6 Days Ago,,,,[],[],[],[],[],[],,,,,unknown,unknown,,no experience requirement found in the available text,261010315
+no,,,11,Lead Business Analyst - Vice President,Citi,Pune Maharashtra India,https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Lead-Business-Analyst---Vice-President_261008587,34,64,1,weak,0.08,0/0,,"[{""need"": ""lead business analyst"", ""gain"": 25}, {""need"": ""vice president"", ""gain"": 25}]",,"{""skill_match"": 0, ""experience_fit"": 0.85, ""domain"": 0, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,workday,direct,,,Posted 12 Days Ago,,,,[],[],[],[],[],[],,,,,over_senior,inferred,8-14,"title implies roughly 8-14 years (centre ~11y), above your 8-year ceiling — inferred from wording, not stated in the posting",261008587
