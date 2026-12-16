@@ -1,0 +1,88 @@
+﻿applied,applied_on,match_feedback,score,title,company,location,url,frozen_score,legacy_score,percentile,band,jd_difficulty,must_coverage,missing_must,top_gaps,score_flags,sub_scores,company_tier,company_basis,company_evidence,source,apply_channel,salary_min,salary_max,updated_at,resume_docx,resume_pdf,tailored_summary,bullets_to_lead_with,rewritten_bullets,keywords_to_add_if_true,fit_exact,fit_partial,fit_gaps,outreach_note,change_log,honest_gap_note,missing_keywords,exp_verdict,exp_confidence,exp_required,exp_why,description_snippet
+no,,,37,Khatabook - Senior Product Manager - Loan Management System,ADJ UTILITY APPS PRIVATE LIMITED,"Bengaluru, Karnataka",https://www.hirist.com/j/khatabook-senior-product-manager-loan-management-system-1678300?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,55,65,19,weak,0.3,0/3,"Minimum 4 years of PM experience, First-principles thinking, Familiarity with technology and working with technical teams","[{""need"": ""Minimum 4 years of PM experience"", ""gain"": 6}, {""need"": ""First-principles thinking"", ""gain"": 6}, {""need"": ""Familiarity with technology and working with technical teams"", ""gain"": 6}, {""need"": ""Loan Origination systems (LOS)"", ""gain"": 3}, {""need"": ""Loan Management systems (LMS)"", ""gain"": 3}]",,"{""skill_match"": 0.1239, ""experience_fit"": 1.0, ""domain"": 0.5, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,serpapi,aggregator,,,,data/resumes/2026-12-16/ADJ_UTILITY_APPS_PRIVATE_LIMITED_Khatabook_Senior_Product_Manager_Loan_Ma/Mehul_Agarwal.docx,data/resumes/2026-12-16/ADJ_UTILITY_APPS_PRIVATE_LIMITED_Khatabook_Senior_Product_Manager_Loan_Ma/Mehul_Agarwal.pdf,"Product manager with 4+ years of experience across digital lending, loan platforms, and growth at Bajaj Finance, scaling consumer lending applications and managing mortgage portfolio disbursals. Designed and shipped core matching engines like the MCP Master and Lead Allocation Master, directly handling lead generation and distribution across lender networks. Experienced in defining product capabilities, managing full product lifecycles, and collaborating with cross-functional teams spanning engineering, compliance, risk, and legal.","[""Designed and shipped the MCP (Minimum Credit Parameters) Master and Lead Allocation Master — a two-sided matching engine that scores ~90,000 leads/month against each partner’s credit criteria and routes every lead to its best-fit lender, lifting lead-to-login conversion 40% and lead-to-disbursal from 0.5% to 0.7% at a ~40% approval rate and 50% match rate."", ""Owned the Personal Loan digital platform (app and web) at ~15 lakh Form-1 submissions/month, turning business and credit requirements into shipped capability while the channel scaled from ~₹400 Cr to ~₹1,100 Cr in monthly disbursals through a period of sector-wide tightening in consumer credit."", ""Rebuilt the application journey with UI/UX — cutting drop-off 40% and completion time 15%, lifting completed applications 30% and automating 22% more of the journey end-to-end through straight-through processing."", ""Next Best Product Engine (in progress): Building a cross-sell framework that checks eligibility across adjacent products when a customer fails the primary product’s criteria, using a propensity model to surface the top 3 relevant offers inside the same journey — converting declined applicants into retained demand instead of lost traffic."", ""Part of a ~20-member cross-functional pod (product, engineering, growth, CX, analytics) with 2 direct reports, aligning 10 functions — Business, Sales, Call Centre, Credit Policy, Risk, Legal, Compliance, IT, CX, and Marketing.""]","[{""original"": ""Designed and shipped the MCP (Minimum Credit Parameters) Master and Lead Allocation Master — a two-sided matching engine that scores ~90,000 leads/month against each partner’s credit criteria and routes every lead to its best-fit lender, lifting lead-to-login conversion 40% and lead-to-disbursal from 0.5% to 0.7% at a ~40% approval rate and 50% match rate."", ""rewritten"": ""Designed and shipped the MCP Master and Lead Allocation Master matching engine to handle lead generation and routing against credit criteria, scoring ~90,000 leads/month and lifting lead-to-login conversion 40% and lead-to-disbursal from 0.5% to 0.7% at a ~40% approval rate and 50% match rate.""}, {""original"": ""Ran the full product lifecycle for platform releases — requirement intake, PRDs, design, build, QA, deployment, and post-launch iteration — as the primary interface between business stakeholders and Engineering on scope, trade-offs, and release status."", ""rewritten"": ""Drove the development of lending platform releases through the full product lifecycle — requirement intake, PRDs, design, build, QA, deployment, and post-launch iteration — working directly with technical teams on scope, trade-offs, and release status.""}, {""original"": ""Rebuilt the application journey with UI/UX — cutting drop-off 40% and completion time 15%, lifting completed applications 30% and automating 22% more of the journey end-to-end through straight-through processing."", ""rewritten"": ""Built user-facing lending journeys with UI/UX optimization — cutting drop-off 40% and completion time 15%, lifting completed applications 30% and automating 22% more of the process end-to-end through straight-through processing.""}]","[""Digital Lending"", ""Business Rules Engines (BRE)"", ""Lead Allocation & Distribution"", ""Straight-Through Processing"", ""Agile/Scrum"", ""Requirement Gathering"", ""BRDs/PRDs"", ""UX Design""]","[""Minimum 4 years of PM experience"", ""Experience with Business Rule Engine (BRE) and lead distribution"", ""Familiarity with technology and working with technical teams"", ""Experience scaling lending products and user-facing journeys""]","[""Experience with data visualisation and dashboarding tools: CV lists Looker Studio, Google Analytics, and SQL, but does not mention Power BI or Tableau as requested in the JD.""]","[""Hands-on experience with specific Loan Management Systems (LMS) or Loan Origination Systems (LOS) by name"", ""Experience using Power BI or Tableau for dashboarding and reporting""]","Hi, I have 4+ years of PM experience scaling digital lending and platform journeys at Bajaj Finance, where I built lead allocation and Business Rules Engine systems scaling disbursals. I'd love to bring my lending background to Khatabook's LMS and platform growth.",Summary rewritten for this JD; 3 bullet(s) reworded to JD vocabulary (metrics preserved verbatim); Bullets reprioritized in: Product Manager - Home Loans; Skill groups reordered (Product & Delivery first),"The job description asks for experience with Power BI or Tableau and specific Loan Management Systems (LMS) by name, which are not explicitly detailed in the CV.","development, platforms, facing, dashboarding, enter, solve, problems, generation, underwriting, disbursement, rule, journeys",good_fit,stated,4+,"asks for 4+ years, you have 4","Responsibilities:
+
+- You'll help us scale our lending product (platform and user experience) as we enter our 10 - 100 journey.
+
+- Build products to solve problems from lead generation to underwriting to disbursement.
+
+- You'll drive the development of key platforms like Loan Origination systems (LOS), Loan Management systems (LMS), and Business Rule Engine (BRE) etc.
+
+- Work on user - facing lending journeys, agent - facing platforms, and operations tools to improve the overall lending experience and operational efficiency.
+
+- Leverage data for decision - making and work on dashboarding and reporting to drive product insights and business outcomes.
+
+- Ensure that we're on top of and in compliance with the latest lending regulations.
+
+Requirements :
+
+- You have minimum 4 years of PM experience and are extremely strong at first - principles thinking.
+
+- You enjoy building businesses and not just product features.
+
+- You are passionate about building beautiful and intuitive products.
+
+- You have a high sense of ownership and relentless hustle to get things done.
+
+- You want to build your own billion - dollar startup someday.
+
+- You have familiarity with technology and an understanding of how to work with technical teams.
+
+- You have experience with data visualisation and dashboarding tools such as Power BI or Tableau.
+
+- You are enthusiastic about AI and interested in exploring its applications in product development and problem - solving."
+no,,,30,Business Head-NBFC(Banking Partnerships & Digital Lending),MobiKwik,"Gurugram, Haryana",https://bebee.com/in/jobs/business-head-nbfcbanking-partnerships-digital-lending-mobikwik-gurugram--t7xk-979322374?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,60,65,24,weak,0.62,8/12,"track unit economics, channelbalance growth, portfolio quality, close partnership","[{""need"": ""track unit economics"", ""gain"": 2}, {""need"": ""channelbalance growth"", ""gain"": 2}, {""need"": ""portfolio quality"", ""gain"": 2}, {""need"": ""close partnership"", ""gain"": 2}, {""need"": ""business head-nbfc"", ""gain"": 1}]",,"{""skill_match"": 0.419, ""experience_fit"": 0.52, ""domain"": 1, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",adjacent,allowlist,'MobiKwik' is on the company allowlist under 'payments_merchant_solutions',serpapi,aggregator,,,20 days ago,data/resumes/2026-12-16/MobiKwik_Business_Head_NBFC_Banking_Partnerships_/Mehul_Agarwal.docx,data/resumes/2026-12-16/MobiKwik_Business_Head_NBFC_Banking_Partnerships_/Mehul_Agarwal.pdf,,[],[],[],[],[],[],,No changes vs base CV,LLM output was not parseable; raw output kept.,"co-lending, banks, nbfcs, base, disbursement, unit, partnership, collections, tech, mobikwik, fintech, negotiate",over_senior,stated,12-16,"asks for 12-16 years, above your 8-year ceiling","Role & responsibilities Partnerships & lender management - Build, negotiate and manage partnerships with banks and NBFCs for personal loans, BNPL/pay-later and other digital credit products
+
+
+Structure commercial arrangements: co-lending, Default Loss Guarantee (DLG), revenue share, sourcing fees and capital allocationExpand lender capacity and diversify the partner base to secure stable, cost-efficient fundingRun governance with partners: monthly business reviews, portfolio performance, audits and escalations P&L ownership - Own the lending P&L end to end: AUM and disbursement growth, net revenue, cost of acquisition, credit cost and contribution marginSet annual operating plans and monthly targets; track unit economics by product, cohort and channelBalance growth with portfolio quality in close partnership with Credit Risk and Collections Product & growth - Work with Product, Tech and Analytics to launch and improve lending journeys on the MobiKwik platform (onboarding, underwriting integration, disbursement, repayment)Use MobiKwik's user base and transaction data to drive cross-sell, pre-approved offers and new credit productsImprove funnel conversion, approval rates and repeat borrowing Regulatory & compliance - Ensure all partnerships comply with RBI Digital Lending Directions, DLG and co-lending norms, KFS, fair practices and grievance redressal requirementsWork with Legal and Compliance on partner agreements, LSP obligations and audit readiness Leadership - Lead and grow a team of partnership, business and program managersRepresent the lending business with senior management, the board and external stakeholders Preferred candidate profile Must have - 12 to 16 years of experience in lending, with at least 56 years in digital lending, fintech lending or bank/NBFC partnershipsProven record of owning a P&L or a large lending book with clear growth and profitability outcomesStrong existing network across banks and NBFCs;
+experience closing co-lending or DLG partne"
+no,,,27,wibmo - Senior Manager - Partnerships - SMB Lending,Wibmo,"Bengaluru, Karnataka",https://www.iimjobs.com/j/wibmo-senior-manager-partnerships-smb-lending-1752724?ref=kp_p_prm&jobPos=26&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,56,51,9,weak,0.38,0/0,,"[{""need"": ""wibmo"", ""gain"": 2}, {""need"": ""senior manager"", ""gain"": 2}, {""need"": ""smb lending"", ""gain"": 2}, {""need"": ""payu credit develops"", ""gain"": 2}, {""need"": ""executes strategies"", ""gain"": 2}]",,"{""skill_match"": 0.2821, ""experience_fit"": 0.564, ""domain"": 1, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,serpapi,aggregator,,,2 days ago,,,,[],[],[],[],[],[],,,,"payu, fintech, develop, profitable, sustainable, focus, partnership, apps, aggregators, offer, proposition, similar",over_senior,stated,10+,"asks for 10+ years, above your 8-year ceiling","The business team at PayU Credit develops and executes strategies for driving profitable and sustainable business growth.
+
+The role is within the Business team at PayU Finance, a RBI registered NBFC, with specific focus on growing personal loan business via developing partnerships with consumer franchisees with key focus areas on:
+
+1. FLDG partnership:
+
+- Partnership with Fintech players to help them scale.
+
+2. Consumer apps and aggregators:
+
+- Partner with consumer apps and aggregators to offer personal loan and other PayU enabled products.
+
+About The Role:
+
+Joining our business team offers you the chance to be a part of a foundational team to scale personal loan business driven by consumer franchise partnerships.
+
+Consumer franchises are increasingly looking to develop financial propositions for their consumers with various objectives including monetization.
+
+Therefore, PayU is building out its partnerships capabilities and will continue to do so in the coming years.
+
+You will be able to help shape the efforts at PayU towards this objective.
+
+Responsibilities:
+
+- Get to develop FinTech ecosystem in India powered by PayU Finance assets.
+
+- Develop strategy to grow partnerships led business in a profitable and sustainable manner.
+
+- Own and execute the strategy by working closely with PayU internal teams.
+
+- Work with partners to get them to adopt PayU proposition and work with them to continuously improve PayU's value proposition.
+
+- Own the P&L from the business and drive continuous improvements to P&L.
+
+Requirements:
+
+- A degree in management, engineering or other similar quantitative field from a premier institute.
+
+- 10+ years of work experience in unsecured credit business product roles or similar roles at a NBFC / Fintech / Bank.
+
+- Demonstrated delivery of driving structural business change.
+
+- Detail oriented with strong organisational skills.
+
+- Ability to function in a high volume setting with tight deadlines.
+
+- Strong problem-solving skills.
+
+- Excellen"
+no,,,25,Senior Product Owner,74Software,"Noida, Ghaziabad",https://www.adzuna.in/details/5995650860?utm_medium=api&utm_source=195aa6d0,43,58,2,weak,0.08,0/0,,"[{""need"": ""senior product owner"", ""gain"": 2}, {""need"": ""shape"", ""gain"": 2}, {""need"": ""future"", ""gain"": 2}, {""need"": ""digital banking"", ""gain"": 2}, {""need"": ""sbs"", ""gain"": 2}]",,"{""skill_match"": 0.2191, ""experience_fit"": 0.85, ""domain"": 0, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,adzuna,aggregator,,,2026-12-09T12:33:41Z,,,,[],[],[],[],[],[],,,,"banking, shape, future, play, critical, defining, roadmaps, successful, innovative, solutions, used, financial",good_fit,inferred,6-10,"asks for 6-10 years, you have 4","This is more than a job—it's an opportunity to shape the future of digital banking. As a Product Owner at SBS, you will play a critical role in defining product strategy, building roadmaps, and driving the successful delivery of innovative banking solutions used by financial institutions around the world. Working closely with Product Management, Engineering, Architecture, and other key stakeholders, you will translate business needs into product capabilities, prioritize features, and guide cros…"
+no,,,19,"Product Manager – Housings, Systems & Digital Solutions, Pune",Pall Corporation,"Navi Mumbai, Maharashtra",https://www.adzuna.in/details/6004984775?utm_medium=api&utm_source=195aa6d0,34,25,1,weak,0.08,0/0,,"[{""need"": ""systems digital solutions"", ""gain"": 2}, {""need"": ""pune bring"", ""gain"": 2}, {""need"": ""ready"", ""gain"": 2}, {""need"": ""accelerate"", ""gain"": 2}, {""need"": ""real difference"", ""gain"": 2}]",,"{""skill_match"": 0.1071, ""experience_fit"": 0.85, ""domain"": 0, ""education"": 1.0, ""achievement"": 1, ""trajectory"": 1.0}",unknown,unknown,,adzuna,aggregator,,,2026-12-15T17:39:46Z,,,,[],[],[],[],[],[],,,,"life, danaher, bring, ready, accelerate, make, real, difference, sciences, diagnostics, biotechnology, pall",unknown,unknown,,no experience requirement found in the available text,"Bring more to life. Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology? At Pall Corporation, one of Danaher’s 15 operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. You’ll thrive in a culture of belonging where you and your unique viewpoint matter. And by harnessing Danaher’s system of continuous improvement, you help turn ideas into impact – innovating at th…"
